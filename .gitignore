@@ -1,0 +1,9 @@
+.venv/
+data/raw/
+results/nulls/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+results/dictionary_rebuilt.json
+README.md.cuts

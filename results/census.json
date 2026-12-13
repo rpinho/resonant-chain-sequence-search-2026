@@ -1,0 +1,73 @@
+{
+ "archive": {
+  "rows": 6477,
+  "valid_planets": 5205,
+  "cut_reasons": {
+   "": 5205,
+   "no_error": 495,
+   "frac_err>1e-2": 359,
+   "no_period": 358,
+   "controversial": 54,
+   "period_limit": 6
+  },
+  "multi_systems": 850,
+  "scored_systems": 275,
+  "n_hist": {
+   "2": 575,
+   "3": 179,
+   "4": 67,
+   "5": 20,
+   "6": 7,
+   "7": 1,
+   "8": 1
+  },
+  "ratio_pool_size": 1262,
+  "systems_with_equal_periods": 0
+ },
+ "koi": {
+  "rows": 9564,
+  "valid_planets": 4204,
+  "cut_reasons": {
+   "disposition": 4839,
+   "": 4204,
+   "ntransits<3": 480,
+   "no_error": 41
+  },
+  "multi_systems": 687,
+  "scored_systems": 240,
+  "n_hist": {
+   "2": 447,
+   "3": 160,
+   "4": 55,
+   "5": 22,
+   "6": 2,
+   "7": 1
+  },
+  "ratio_pool_size": 1036,
+  "systems_with_equal_periods": 0
+ },
+ "toi": {
+  "rows": 8183,
+  "valid_planets": 5896,
+  "cut_reasons": {
+   "": 5896,
+   "disposition": 1949,
+   "Nest<3": 239,
+   "no_period": 90,
+   "no_error": 9
+  },
+  "multi_systems": 207,
+  "scored_systems": 43,
+  "n_hist": {
+   "2": 164,
+   "3": 35,
+   "4": 5,
+   "5": 3
+  },
+  "ratio_pool_size": 261,
+  "systems_with_equal_periods": 0
+ },
+ "N_sys": 558,
+ "thr": 1.7921146953405018e-05,
+ "N_draw": 1116000
+}

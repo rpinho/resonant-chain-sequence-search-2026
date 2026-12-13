@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Integer-sequence period chains in known multi-planet systems: a pre-registered search (SETI Commons cg2-exoarchive-resonant-chain-integer-sequences)"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: [CC-BY-4.0, CC-BY-SA-4.0]  # CC BY-SA 4.0 applies only to dictionary/dictionary.json (OEIS data)
+doi: "10.5281/zenodo.25161944"
+date-released: 2026-12-13
+repository-code: "https://github.com/rpinho/resonant-chain-sequence-search-2026"
+keywords: [SETI, technosignatures, exoplanets, resonant chains, mean-motion resonance, integer sequences, OEIS, pre-registration, null result]
+references:
+  - type: article
+    title: "Mathematical encoding within multi-resonant planetary systems as SETI beacons"
+    authors:
+      - family-names: Clement
+        given-names: Matthew S.
+      - family-names: Raymond
+        given-names: Sean N.
+      - family-names: Veras
+        given-names: Dimitri
+      - family-names: Kipping
+        given-names: David
+    year: 2022
+    identifiers:
+      - type: other
+        value: "arXiv:2204.14259"

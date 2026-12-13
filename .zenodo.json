@@ -1,0 +1,46 @@
+{
+ "title": "Integer-sequence period chains in known multi-planet systems: a pre-registered search (SETI Commons cg2-exoarchive-resonant-chain-integer-sequences)",
+ "upload_type": "dataset",
+ "description": "<p>A pre-registered test of the proposal by Clement, Raymond, Veras &amp; Kipping (2022, arXiv:2204.14259) that a society could arrange planets in a resonant chain whose periods follow an integer sequence. Answers SETI Commons problem cg2-exoarchive-resonant-chain-integer-sequences (https://seticommons.org/problems/cg2-exoarchive-resonant-chain-integer-sequences).</p>\n<p>Every multi-planet system in the NASA Exoplanet Archive (pscomppars), the Kepler KOI cumulative table and the ExoFOP TESS TOI table (queried 2026-12-13) was listed: 1,744 systems, of which 558 with at least 3 planets passing frozen period cuts were scored against a frozen dictionary of 202 integer sequences (8 named sequences plus the first 200 OEIS sequences with at least 8 distinct terms between 1 and 99), with nulls built from each catalogue's empirical period ratios and offsets from resonance.</p>\n<p>Three runs fall below a threshold (p &lt; 0.01/558 under the period-ratio null): Kepler-223 in the archive and the KOI table (3:4:6:8 chain) and four planets of HD 110067. All three are known natural resonant chains, and in each the sequence fits exactly as well as the plain resonant chain; no system is unexplained after checks. Injected exact sequences in 4-planet systems are recovered at 0.91-1.00 (detuning up to 1e-4). 95% upper limits on the fraction of systems carrying a dictionary sequence at detuning up to 1e-4, counting Kepler-223 as a possible signal: archive 4.0% (N = 275), KOI 4.3% (N = 240), TOI 30% (N = 43), deduplicated union 3.1% (N = 390). The limits were revised after the first referee round.</p>\n<p>AI agents (Claude) did the analysis at the author's direction. A separate AI model (another Claude instance, Claude Sonnet) refereed it blind in a clean room over two rounds; the second round accepted it with no fatal issues. No human expert has reviewed it, and it is not peer-reviewed.</p>\n<p>This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program. This research has made use of the Exoplanet Follow-up Observation Program (ExoFOP; DOI: 10.26134/ExoFOP5) website, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program. Integer sequences from the OEIS (https://oeis.org); the file dictionary/dictionary.json is OEIS data under CC BY-SA 4.0. Problem text: SETI Commons (CC BY 4.0).</p>",
+ "creators": [
+  {
+   "name": "Pinho, Ricardo",
+   "orcid": "0009-0006-2744-2599"
+  }
+ ],
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "keywords": [
+  "SETI",
+  "technosignatures",
+  "exoplanets",
+  "resonant chains",
+  "mean-motion resonance",
+  "integer sequences",
+  "OEIS",
+  "Kepler",
+  "TESS",
+  "pre-registration",
+  "null result"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "arXiv:2204.14259",
+   "relation": "references"
+  },
+  {
+   "identifier": "https://seticommons.org/problems/cg2-exoarchive-resonant-chain-integer-sequences",
+   "relation": "isSupplementTo"
+  },
+  {
+   "identifier": "10.26134/ExoFOP5",
+   "relation": "references"
+  },
+  {
+   "identifier": "https://github.com/rpinho/resonant-chain-sequence-search-2026",
+   "relation": "isSupplementedBy",
+   "resource_type": "software"
+  }
+ ],
+ "notes": "AI agents (Claude) did the analysis at the author's direction; a separate AI model (Claude Sonnet) refereed it in a clean room; no human expert reviewed it; not peer-reviewed. Licence: CC BY 4.0, except dictionary/dictionary.json (OEIS data, CC BY-SA 4.0)."
+}

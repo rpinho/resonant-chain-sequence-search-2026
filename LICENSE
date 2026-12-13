@@ -1,0 +1,9 @@
+Copyright (c) 2026 Ricardo Pinho
+
+The original code, text and derived tables in this repository are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Exception: dictionary/dictionary.json contains integer-sequence data and names from the OEIS (https://oeis.org), which
+are licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); that file is distributed under
+CC BY-SA 4.0. SETI_COMMONS_PROBLEM.md is SETI Commons project text (CC BY 4.0). Catalogue values in results/ come from
+the NASA Exoplanet Archive and ExoFOP (see README.md for the required acknowledgements).
